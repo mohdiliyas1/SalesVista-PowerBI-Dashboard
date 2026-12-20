@@ -30,4 +30,4 @@ Profit margin is calculated by dividing total profit by total sales. This ensure
 | Average profit per order | 11,453.49 | 14,437.50 |
 | Margin | 22.12% | 20.32% |
 
-Clear the date filter before testing East. Clear the region filter afterward and verify that all totals return to the first column.
+The table compares overall performance with the East region for the full reporting period, illustrating how regional filtering affects each KPI.
