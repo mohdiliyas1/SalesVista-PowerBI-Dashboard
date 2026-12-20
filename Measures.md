@@ -1,7 +1,6 @@
-# SalesVista | Measure reference
+# SalesVista | DAX Measures
 
-These are equivalent DAX examples for rebuilding the dashboard. Replace 'Sales' with the actual model table name. Create each measure separately.
-
+The following DAX formulas represent the seven key performance indicators (KPIs) in the SalesVista dashboard, covering revenue, profitability, order volume and sales performance. The table name Sales is used for reference.
 ```dax
 Total Sales = SUM('Sales'[Sales])
 
@@ -18,9 +17,8 @@ Average Profit per Order = DIVIDE([Total Profit], [Total Orders])
 Profit Margin = DIVIDE([Total Profit], [Total Sales])
 ```
 
-Format Profit Margin as a percentage with two decimals. Calculate it from the totals in the current filter context. Averaging row percentages would give small and large orders equal weight.
-
-## Acceptance checks
+Profit margin is calculated by dividing total profit by total sales. This ensures accurate profitability analysis across different regions and date ranges.
+## 	KPI Validation
 
 | Measure | All orders | East only |
 |---|---:|---:|
