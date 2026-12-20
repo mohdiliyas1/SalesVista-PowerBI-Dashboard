@@ -1,12 +1,11 @@
 # SalesVista | Sales Performance Dashboard
 [![Live Demo](https://img.shields.io/badge/Live_Demo-View_Dashboard-2EA44F?style=for-the-badge&logo=github)](https://mohdiliyas1.github.io/SalesVista-PowerBI-Dashboard/)
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-0078D4?style=flat-square)
-![CSV](https://img.shields.io/badge/CSV-217346?style=flat-square)
-![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-181717?style=flat-square&logo=github)
-
-**Power BI · DAX · CSV**  
+[![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square)](Dashboard.png)
+[![DAX](https://img.shields.io/badge/DAX-0078D4?style=flat-square)](Measures.md)
+[![CSV](https://img.shields.io/badge/CSV-217346?style=flat-square)](#scope-and-validation)
+[![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-181717?style=flat-square&logo=github)](https://mohdiliyas1.github.io/SalesVista-PowerBI-Dashboard/)
+  
 Which categories generate the most revenue, and which retain the most profit per unit of sales?
 
 ![Power BI dashboard showing seven KPIs, monthly sales, category and city comparisons, payment shares and two filters](Dashboard.png)
